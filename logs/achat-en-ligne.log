@@ -1,0 +1,361 @@
+2026-03-20T18:29:50.873Z  INFO 11536 --- [achat-en-ligne-ms] [main] c.g.company.AchatEnLigneMsApplication    : Starting AchatEnLigneMsApplication using Java 23.0.2 with PID 11536 (C:\Users\wisem\Documents\ecole\M2GL\S3\javade\achat-en-ligne-ms\target\classes started by wisem in C:\Users\wisem\Documents\ecole\M2GL\S3\javade\achat-en-ligne-ms)
+2026-03-20T18:29:50.879Z DEBUG 11536 --- [achat-en-ligne-ms] [main] c.g.company.AchatEnLigneMsApplication    : Running with Spring Boot v3.2.0, Spring v6.1.1
+2026-03-20T18:29:50.881Z  INFO 11536 --- [achat-en-ligne-ms] [main] c.g.company.AchatEnLigneMsApplication    : No active profile set, falling back to 1 default profile: "default"
+2026-03-20T18:29:52.215Z  INFO 11536 --- [achat-en-ligne-ms] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-03-20T18:29:52.282Z  INFO 11536 --- [achat-en-ligne-ms] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 58 ms. Found 4 JPA repository interfaces.
+2026-03-20T18:29:53.215Z  INFO 11536 --- [achat-en-ligne-ms] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2026-03-20T18:29:53.224Z  INFO 11536 --- [achat-en-ligne-ms] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-03-20T18:29:53.224Z  INFO 11536 --- [achat-en-ligne-ms] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.16]
+2026-03-20T18:29:53.285Z  INFO 11536 --- [achat-en-ligne-ms] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-03-20T18:29:53.286Z  INFO 11536 --- [achat-en-ligne-ms] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 2310 ms
+2026-03-20T18:29:53.466Z  INFO 11536 --- [achat-en-ligne-ms] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-03-20T18:29:53.657Z  INFO 11536 --- [achat-en-ligne-ms] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:achatdb user=SA
+2026-03-20T18:29:53.659Z  INFO 11536 --- [achat-en-ligne-ms] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-03-20T18:29:53.668Z  INFO 11536 --- [achat-en-ligne-ms] [main] o.s.b.a.h2.H2ConsoleAutoConfiguration    : H2 console available at '/h2-console'. Database available at 'jdbc:h2:mem:achatdb'
+2026-03-20T18:29:53.988Z  INFO 11536 --- [achat-en-ligne-ms] [main] .e.s.o.t.o.p.UpfrontAllocatingPageSource : Allocating 10.0MB in chunks
+2026-03-20T18:29:54.020Z  INFO 11536 --- [achat-en-ligne-ms] [main] org.ehcache.core.EhcacheManager          : Cache 'produits' created in EhcacheManager.
+2026-03-20T18:29:54.028Z  INFO 11536 --- [achat-en-ligne-ms] [main] org.ehcache.jsr107.Eh107CacheManager     : Registering Ehcache MBean javax.cache:type=CacheStatistics,CacheManager=urn.X-ehcache.jsr107-default-config,Cache=produits
+2026-03-20T18:29:54.033Z  INFO 11536 --- [achat-en-ligne-ms] [main] .e.s.o.t.o.p.UpfrontAllocatingPageSource : Allocating 10.0MB in chunks
+2026-03-20T18:29:54.039Z  INFO 11536 --- [achat-en-ligne-ms] [main] org.ehcache.core.EhcacheManager          : Cache 'userAccounts' created in EhcacheManager.
+2026-03-20T18:29:54.039Z  INFO 11536 --- [achat-en-ligne-ms] [main] org.ehcache.jsr107.Eh107CacheManager     : Registering Ehcache MBean javax.cache:type=CacheStatistics,CacheManager=urn.X-ehcache.jsr107-default-config,Cache=userAccounts
+2026-03-20T18:29:54.042Z  INFO 11536 --- [achat-en-ligne-ms] [main] .e.s.o.t.o.p.UpfrontAllocatingPageSource : Allocating 10.0MB in chunks
+2026-03-20T18:29:54.055Z  INFO 11536 --- [achat-en-ligne-ms] [main] org.ehcache.core.EhcacheManager          : Cache 'achats' created in EhcacheManager.
+2026-03-20T18:29:54.056Z  INFO 11536 --- [achat-en-ligne-ms] [main] org.ehcache.jsr107.Eh107CacheManager     : Registering Ehcache MBean javax.cache:type=CacheStatistics,CacheManager=urn.X-ehcache.jsr107-default-config,Cache=achats
+2026-03-20T18:29:54.058Z  INFO 11536 --- [achat-en-ligne-ms] [main] .e.s.o.t.o.p.UpfrontAllocatingPageSource : Allocating 10.0MB in chunks
+2026-03-20T18:29:54.064Z  INFO 11536 --- [achat-en-ligne-ms] [main] org.ehcache.core.EhcacheManager          : Cache 'ventes' created in EhcacheManager.
+2026-03-20T18:29:54.064Z  INFO 11536 --- [achat-en-ligne-ms] [main] org.ehcache.jsr107.Eh107CacheManager     : Registering Ehcache MBean javax.cache:type=CacheStatistics,CacheManager=urn.X-ehcache.jsr107-default-config,Cache=ventes
+2026-03-20T18:29:54.164Z  INFO 11536 --- [achat-en-ligne-ms] [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-03-20T18:29:54.272Z  INFO 11536 --- [achat-en-ligne-ms] [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.3.1.Final
+2026-03-20T18:29:54.327Z  INFO 11536 --- [achat-en-ligne-ms] [main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-03-20T18:29:54.563Z  INFO 11536 --- [achat-en-ligne-ms] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-03-20T18:29:54.612Z  WARN 11536 --- [achat-en-ligne-ms] [main] org.hibernate.orm.deprecation            : HHH90000025: H2Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-03-20T18:29:55.404Z  INFO 11536 --- [achat-en-ligne-ms] [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-03-20T18:29:55.421Z DEBUG 11536 --- [achat-en-ligne-ms] [main] org.hibernate.SQL                        : 
+    drop table if exists achats cascade 
+2026-03-20T18:29:55.424Z DEBUG 11536 --- [achat-en-ligne-ms] [main] org.hibernate.SQL                        : 
+    drop table if exists produits cascade 
+2026-03-20T18:29:55.425Z DEBUG 11536 --- [achat-en-ligne-ms] [main] org.hibernate.SQL                        : 
+    drop table if exists user_accounts cascade 
+2026-03-20T18:29:55.425Z DEBUG 11536 --- [achat-en-ligne-ms] [main] org.hibernate.SQL                        : 
+    drop table if exists ventes cascade 
+2026-03-20T18:29:55.430Z DEBUG 11536 --- [achat-en-ligne-ms] [main] org.hibernate.SQL                        : 
+    create table achats (
+        quantity float(53) not null,
+        datep timestamp(6) not null,
+        id bigint generated by default as identity,
+        product_id bigint not null,
+        user_id bigint not null,
+        primary key (id)
+    )
+2026-03-20T18:29:55.438Z DEBUG 11536 --- [achat-en-ligne-ms] [main] org.hibernate.SQL                        : 
+    create table produits (
+        stock float(53) not null,
+        id bigint generated by default as identity,
+        user_id bigint not null,
+        ref varchar(50) not null unique,
+        name varchar(200) not null,
+        primary key (id)
+    )
+2026-03-20T18:29:55.440Z DEBUG 11536 --- [achat-en-ligne-ms] [main] org.hibernate.SQL                        : 
+    create table user_accounts (
+        id bigint generated by default as identity,
+        email varchar(100) not null unique,
+        password varchar(255) not null,
+        role varchar(255) not null,
+        primary key (id)
+    )
+2026-03-20T18:29:55.442Z DEBUG 11536 --- [achat-en-ligne-ms] [main] org.hibernate.SQL                        : 
+    create table ventes (
+        quantity float(53) not null,
+        datep timestamp(6) not null,
+        id bigint generated by default as identity,
+        product_id bigint not null,
+        user_id bigint not null,
+        primary key (id)
+    )
+2026-03-20T18:29:55.444Z DEBUG 11536 --- [achat-en-ligne-ms] [main] org.hibernate.SQL                        : 
+    alter table if exists achats 
+       add constraint FKnevw3m0g2iaw13qgr8gvbxeeo 
+       foreign key (product_id) 
+       references produits
+2026-03-20T18:29:55.453Z DEBUG 11536 --- [achat-en-ligne-ms] [main] org.hibernate.SQL                        : 
+    alter table if exists achats 
+       add constraint FK66ecn4qv90yyj3gcljc4032iv 
+       foreign key (user_id) 
+       references user_accounts
+2026-03-20T18:29:55.455Z DEBUG 11536 --- [achat-en-ligne-ms] [main] org.hibernate.SQL                        : 
+    alter table if exists produits 
+       add constraint FKujxwwyv3a4rg3css92ukdj47 
+       foreign key (user_id) 
+       references user_accounts
+2026-03-20T18:29:55.456Z DEBUG 11536 --- [achat-en-ligne-ms] [main] org.hibernate.SQL                        : 
+    alter table if exists ventes 
+       add constraint FKrm8p5jhjb6h9wfkrgxrc0okrm 
+       foreign key (product_id) 
+       references produits
+2026-03-20T18:29:55.458Z DEBUG 11536 --- [achat-en-ligne-ms] [main] org.hibernate.SQL                        : 
+    alter table if exists ventes 
+       add constraint FK145e5c5x8773hsd77tnesvoeg 
+       foreign key (user_id) 
+       references user_accounts
+2026-03-20T18:29:55.463Z  INFO 11536 --- [achat-en-ligne-ms] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-03-20T18:29:55.865Z DEBUG 11536 --- [achat-en-ligne-ms] [main] c.g.company.security.JwtAuthFilter       : Filter 'jwtAuthFilter' configured for use
+2026-03-20T18:29:55.926Z  INFO 11536 --- [achat-en-ligne-ms] [main] o.s.d.j.r.query.QueryEnhancerFactory     : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-03-20T18:29:57.431Z  INFO 11536 --- [achat-en-ligne-ms] [main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 3 endpoint(s) beneath base path '/actuator'
+2026-03-20T18:29:57.515Z  INFO 11536 --- [achat-en-ligne-ms] [main] o.s.s.web.DefaultSecurityFilterChain     : Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@203ad254, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@20be2d3f, org.springframework.security.web.context.SecurityContextHolderFilter@1d504f2c, org.springframework.security.web.header.HeaderWriterFilter@63b15742, org.springframework.web.filter.CorsFilter@2e0d0819, org.springframework.security.web.authentication.logout.LogoutFilter@2ce028fa, com.groupeisi.company.security.JwtAuthFilter@7746330a, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@40f9f97e, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@1fc48b16, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@23885f6a, org.springframework.security.web.session.SessionManagementFilter@49038769, org.springframework.security.web.access.ExceptionTranslationFilter@480f24b1, org.springframework.security.web.access.intercept.AuthorizationFilter@1c5fc]
+2026-03-20T18:29:58.178Z  INFO 11536 --- [achat-en-ligne-ms] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path ''
+2026-03-20T18:29:58.187Z  INFO 11536 --- [achat-en-ligne-ms] [main] c.g.company.AchatEnLigneMsApplication    : Started AchatEnLigneMsApplication in 7.924 seconds (process running for 11.085)
+2026-03-20T18:29:58.190Z  INFO 11536 --- [achat-en-ligne-ms] [main] c.g.company.config.DataInitializer       : ========================================
+2026-03-20T18:29:58.190Z  INFO 11536 --- [achat-en-ligne-ms] [main] c.g.company.config.DataInitializer       :   INITIALISATION DES DONNÉES DE DÉMO
+2026-03-20T18:29:58.190Z  INFO 11536 --- [achat-en-ligne-ms] [main] c.g.company.config.DataInitializer       : ========================================
+2026-03-20T18:29:58.344Z DEBUG 11536 --- [achat-en-ligne-ms] [main] org.hibernate.SQL                        : 
+    insert 
+    into
+        user_accounts
+        (email, password, role, id) 
+    values
+        (?, ?, ?, default)
+2026-03-20T18:29:58.454Z DEBUG 11536 --- [achat-en-ligne-ms] [main] org.hibernate.SQL                        : 
+    insert 
+    into
+        user_accounts
+        (email, password, role, id) 
+    values
+        (?, ?, ?, default)
+2026-03-20T18:29:58.527Z DEBUG 11536 --- [achat-en-ligne-ms] [main] org.hibernate.SQL                        : 
+    insert 
+    into
+        user_accounts
+        (email, password, role, id) 
+    values
+        (?, ?, ?, default)
+2026-03-20T18:29:58.528Z  INFO 11536 --- [achat-en-ligne-ms] [main] c.g.company.config.DataInitializer       : ✅ Utilisateurs créés : admin, alice, bob
+2026-03-20T18:29:58.534Z DEBUG 11536 --- [achat-en-ligne-ms] [main] org.hibernate.SQL                        : 
+    insert 
+    into
+        produits
+        (name, ref, stock, user_id, id) 
+    values
+        (?, ?, ?, ?, default)
+2026-03-20T18:29:58.537Z DEBUG 11536 --- [achat-en-ligne-ms] [main] org.hibernate.SQL                        : 
+    insert 
+    into
+        produits
+        (name, ref, stock, user_id, id) 
+    values
+        (?, ?, ?, ?, default)
+2026-03-20T18:29:58.539Z DEBUG 11536 --- [achat-en-ligne-ms] [main] org.hibernate.SQL                        : 
+    insert 
+    into
+        produits
+        (name, ref, stock, user_id, id) 
+    values
+        (?, ?, ?, ?, default)
+2026-03-20T18:29:58.540Z DEBUG 11536 --- [achat-en-ligne-ms] [main] org.hibernate.SQL                        : 
+    insert 
+    into
+        produits
+        (name, ref, stock, user_id, id) 
+    values
+        (?, ?, ?, ?, default)
+2026-03-20T18:29:58.541Z  INFO 11536 --- [achat-en-ligne-ms] [main] c.g.company.config.DataInitializer       : ✅ Produits créés : Laptop, Phone, Chaise, Bureau
+2026-03-20T18:29:58.546Z DEBUG 11536 --- [achat-en-ligne-ms] [main] org.hibernate.SQL                        : 
+    insert 
+    into
+        achats
+        (datep, product_id, quantity, user_id, id) 
+    values
+        (?, ?, ?, ?, default)
+2026-03-20T18:29:58.580Z DEBUG 11536 --- [achat-en-ligne-ms] [main] org.hibernate.SQL                        : 
+    select
+        p1_0.id,
+        p1_0.name,
+        p1_0.ref,
+        p1_0.stock,
+        p1_0.user_id 
+    from
+        produits p1_0 
+    where
+        p1_0.id=?
+2026-03-20T18:29:58.593Z DEBUG 11536 --- [achat-en-ligne-ms] [main] org.hibernate.SQL                        : 
+    update
+        produits 
+    set
+        name=?,
+        ref=?,
+        stock=?,
+        user_id=? 
+    where
+        id=?
+2026-03-20T18:29:58.596Z DEBUG 11536 --- [achat-en-ligne-ms] [main] org.hibernate.SQL                        : 
+    insert 
+    into
+        achats
+        (datep, product_id, quantity, user_id, id) 
+    values
+        (?, ?, ?, ?, default)
+2026-03-20T18:29:58.598Z DEBUG 11536 --- [achat-en-ligne-ms] [main] org.hibernate.SQL                        : 
+    select
+        p1_0.id,
+        p1_0.name,
+        p1_0.ref,
+        p1_0.stock,
+        p1_0.user_id 
+    from
+        produits p1_0 
+    where
+        p1_0.id=?
+2026-03-20T18:29:58.599Z DEBUG 11536 --- [achat-en-ligne-ms] [main] org.hibernate.SQL                        : 
+    update
+        produits 
+    set
+        name=?,
+        ref=?,
+        stock=?,
+        user_id=? 
+    where
+        id=?
+2026-03-20T18:29:58.601Z DEBUG 11536 --- [achat-en-ligne-ms] [main] org.hibernate.SQL                        : 
+    insert 
+    into
+        achats
+        (datep, product_id, quantity, user_id, id) 
+    values
+        (?, ?, ?, ?, default)
+2026-03-20T18:29:58.602Z DEBUG 11536 --- [achat-en-ligne-ms] [main] org.hibernate.SQL                        : 
+    select
+        p1_0.id,
+        p1_0.name,
+        p1_0.ref,
+        p1_0.stock,
+        p1_0.user_id 
+    from
+        produits p1_0 
+    where
+        p1_0.id=?
+2026-03-20T18:29:58.604Z DEBUG 11536 --- [achat-en-ligne-ms] [main] org.hibernate.SQL                        : 
+    update
+        produits 
+    set
+        name=?,
+        ref=?,
+        stock=?,
+        user_id=? 
+    where
+        id=?
+2026-03-20T18:29:58.604Z  INFO 11536 --- [achat-en-ligne-ms] [main] c.g.company.config.DataInitializer       : ✅ Achats de démo créés
+2026-03-20T18:29:58.608Z DEBUG 11536 --- [achat-en-ligne-ms] [main] org.hibernate.SQL                        : 
+    insert 
+    into
+        ventes
+        (datep, product_id, quantity, user_id, id) 
+    values
+        (?, ?, ?, ?, default)
+2026-03-20T18:29:58.609Z DEBUG 11536 --- [achat-en-ligne-ms] [main] org.hibernate.SQL                        : 
+    select
+        p1_0.id,
+        p1_0.name,
+        p1_0.ref,
+        p1_0.stock,
+        p1_0.user_id 
+    from
+        produits p1_0 
+    where
+        p1_0.id=?
+2026-03-20T18:29:58.612Z DEBUG 11536 --- [achat-en-ligne-ms] [main] org.hibernate.SQL                        : 
+    update
+        produits 
+    set
+        name=?,
+        ref=?,
+        stock=?,
+        user_id=? 
+    where
+        id=?
+2026-03-20T18:29:58.613Z DEBUG 11536 --- [achat-en-ligne-ms] [main] org.hibernate.SQL                        : 
+    insert 
+    into
+        ventes
+        (datep, product_id, quantity, user_id, id) 
+    values
+        (?, ?, ?, ?, default)
+2026-03-20T18:29:58.615Z DEBUG 11536 --- [achat-en-ligne-ms] [main] org.hibernate.SQL                        : 
+    select
+        p1_0.id,
+        p1_0.name,
+        p1_0.ref,
+        p1_0.stock,
+        p1_0.user_id 
+    from
+        produits p1_0 
+    where
+        p1_0.id=?
+2026-03-20T18:29:58.616Z DEBUG 11536 --- [achat-en-ligne-ms] [main] org.hibernate.SQL                        : 
+    update
+        produits 
+    set
+        name=?,
+        ref=?,
+        stock=?,
+        user_id=? 
+    where
+        id=?
+2026-03-20T18:29:58.617Z  INFO 11536 --- [achat-en-ligne-ms] [main] c.g.company.config.DataInitializer       : ✅ Ventes de démo créées
+2026-03-20T18:29:58.617Z  INFO 11536 --- [achat-en-ligne-ms] [main] c.g.company.config.DataInitializer       : ========================================
+2026-03-20T18:29:58.617Z  INFO 11536 --- [achat-en-ligne-ms] [main] c.g.company.config.DataInitializer       :   DONNÉES INITIALISÉES AVEC SUCCÈS
+2026-03-20T18:29:58.617Z  INFO 11536 --- [achat-en-ligne-ms] [main] c.g.company.config.DataInitializer       :   Swagger  : http://localhost:8080/swagger-ui.html
+2026-03-20T18:29:58.617Z  INFO 11536 --- [achat-en-ligne-ms] [main] c.g.company.config.DataInitializer       :   H2 Console : http://localhost:8080/h2-console
+2026-03-20T18:29:58.617Z  INFO 11536 --- [achat-en-ligne-ms] [main] c.g.company.config.DataInitializer       :   Login admin  : admin@groupeisi.com / admin123
+2026-03-20T18:29:58.618Z  INFO 11536 --- [achat-en-ligne-ms] [main] c.g.company.config.DataInitializer       :   Login user   : alice@groupeisi.com / alice123
+2026-03-20T18:29:58.618Z  INFO 11536 --- [achat-en-ligne-ms] [main] c.g.company.config.DataInitializer       : ========================================
+2026-03-20T18:29:59.276Z  INFO 11536 --- [achat-en-ligne-ms] [RMI TCP Connection(3)-192.168.1.14] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-03-20T18:29:59.277Z  INFO 11536 --- [achat-en-ligne-ms] [RMI TCP Connection(3)-192.168.1.14] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-03-20T18:29:59.279Z  INFO 11536 --- [achat-en-ligne-ms] [RMI TCP Connection(3)-192.168.1.14] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms
+2026-03-20T18:30:10.063Z DEBUG 11536 --- [achat-en-ligne-ms] [http-nio-8080-exec-1] o.s.security.web.FilterChainProxy        : Securing GET /swagger-ui.html
+2026-03-20T18:30:10.086Z  WARN 11536 --- [achat-en-ligne-ms] [http-nio-8080-exec-1] o.s.w.s.h.HandlerMappingIntrospector     : Cache miss for REQUEST dispatch to '/swagger-ui.html' (previous null). Performing CorsConfiguration lookup. This is logged once only at WARN level, and every time at TRACE.
+2026-03-20T18:30:10.106Z DEBUG 11536 --- [achat-en-ligne-ms] [http-nio-8080-exec-1] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-03-20T18:30:10.110Z  WARN 11536 --- [achat-en-ligne-ms] [http-nio-8080-exec-1] o.s.w.s.h.HandlerMappingIntrospector     : Cache miss for REQUEST dispatch to '/swagger-ui.html' (previous null). Performing MatchableHandlerMapping lookup. This is logged once only at WARN level, and every time at TRACE.
+2026-03-20T18:30:10.128Z DEBUG 11536 --- [achat-en-ligne-ms] [http-nio-8080-exec-1] o.s.security.web.FilterChainProxy        : Secured GET /swagger-ui.html
+2026-03-20T18:30:11.192Z DEBUG 11536 --- [achat-en-ligne-ms] [http-nio-8080-exec-2] o.s.security.web.FilterChainProxy        : Securing GET /swagger-ui/index.html
+2026-03-20T18:30:11.201Z DEBUG 11536 --- [achat-en-ligne-ms] [http-nio-8080-exec-2] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-03-20T18:30:11.207Z DEBUG 11536 --- [achat-en-ligne-ms] [http-nio-8080-exec-2] o.s.security.web.FilterChainProxy        : Secured GET /swagger-ui/index.html
+2026-03-20T18:30:12.129Z DEBUG 11536 --- [achat-en-ligne-ms] [http-nio-8080-exec-3] o.s.security.web.FilterChainProxy        : Securing GET /swagger-ui/swagger-ui.css
+2026-03-20T18:30:12.132Z DEBUG 11536 --- [achat-en-ligne-ms] [http-nio-8080-exec-4] o.s.security.web.FilterChainProxy        : Securing GET /swagger-ui/index.css
+2026-03-20T18:30:12.133Z DEBUG 11536 --- [achat-en-ligne-ms] [http-nio-8080-exec-6] o.s.security.web.FilterChainProxy        : Securing GET /swagger-ui/swagger-ui-bundle.js
+2026-03-20T18:30:12.133Z DEBUG 11536 --- [achat-en-ligne-ms] [http-nio-8080-exec-5] o.s.security.web.FilterChainProxy        : Securing GET /swagger-ui/swagger-initializer.js
+2026-03-20T18:30:12.133Z DEBUG 11536 --- [achat-en-ligne-ms] [http-nio-8080-exec-7] o.s.security.web.FilterChainProxy        : Securing GET /swagger-ui/swagger-ui-standalone-preset.js
+2026-03-20T18:30:12.137Z DEBUG 11536 --- [achat-en-ligne-ms] [http-nio-8080-exec-7] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-03-20T18:30:12.136Z DEBUG 11536 --- [achat-en-ligne-ms] [http-nio-8080-exec-5] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-03-20T18:30:12.137Z DEBUG 11536 --- [achat-en-ligne-ms] [http-nio-8080-exec-4] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-03-20T18:30:12.137Z DEBUG 11536 --- [achat-en-ligne-ms] [http-nio-8080-exec-3] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-03-20T18:30:12.138Z DEBUG 11536 --- [achat-en-ligne-ms] [http-nio-8080-exec-6] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-03-20T18:30:12.141Z DEBUG 11536 --- [achat-en-ligne-ms] [http-nio-8080-exec-7] o.s.security.web.FilterChainProxy        : Secured GET /swagger-ui/swagger-ui-standalone-preset.js
+2026-03-20T18:30:12.141Z DEBUG 11536 --- [achat-en-ligne-ms] [http-nio-8080-exec-4] o.s.security.web.FilterChainProxy        : Secured GET /swagger-ui/index.css
+2026-03-20T18:30:12.141Z DEBUG 11536 --- [achat-en-ligne-ms] [http-nio-8080-exec-5] o.s.security.web.FilterChainProxy        : Secured GET /swagger-ui/swagger-initializer.js
+2026-03-20T18:30:12.141Z DEBUG 11536 --- [achat-en-ligne-ms] [http-nio-8080-exec-3] o.s.security.web.FilterChainProxy        : Secured GET /swagger-ui/swagger-ui.css
+2026-03-20T18:30:12.143Z DEBUG 11536 --- [achat-en-ligne-ms] [http-nio-8080-exec-6] o.s.security.web.FilterChainProxy        : Secured GET /swagger-ui/swagger-ui-bundle.js
+2026-03-20T18:30:12.389Z DEBUG 11536 --- [achat-en-ligne-ms] [http-nio-8080-exec-8] o.s.security.web.FilterChainProxy        : Securing GET /swagger-ui/favicon-32x32.png
+2026-03-20T18:30:12.393Z DEBUG 11536 --- [achat-en-ligne-ms] [http-nio-8080-exec-8] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-03-20T18:30:12.399Z DEBUG 11536 --- [achat-en-ligne-ms] [http-nio-8080-exec-8] o.s.security.web.FilterChainProxy        : Secured GET /swagger-ui/favicon-32x32.png
+2026-03-20T18:30:12.427Z DEBUG 11536 --- [achat-en-ligne-ms] [http-nio-8080-exec-9] o.s.security.web.FilterChainProxy        : Securing GET /api-docs/swagger-config
+2026-03-20T18:30:12.429Z DEBUG 11536 --- [achat-en-ligne-ms] [http-nio-8080-exec-9] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-03-20T18:30:12.434Z DEBUG 11536 --- [achat-en-ligne-ms] [http-nio-8080-exec-9] o.s.security.web.FilterChainProxy        : Secured GET /api-docs/swagger-config
+2026-03-20T18:30:12.489Z DEBUG 11536 --- [achat-en-ligne-ms] [http-nio-8080-exec-10] o.s.security.web.FilterChainProxy        : Securing GET /api-docs
+2026-03-20T18:30:12.492Z DEBUG 11536 --- [achat-en-ligne-ms] [http-nio-8080-exec-10] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-03-20T18:30:12.495Z DEBUG 11536 --- [achat-en-ligne-ms] [http-nio-8080-exec-10] o.s.security.web.FilterChainProxy        : Secured GET /api-docs
+2026-03-20T18:30:13.463Z  INFO 11536 --- [achat-en-ligne-ms] [http-nio-8080-exec-10] o.springdoc.api.AbstractOpenApiResource  : Init duration for springdoc-openapi is: 927 ms
+2026-03-20T18:31:02.818Z  INFO 11536 --- [achat-en-ligne-ms] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-03-20T18:31:02.882Z DEBUG 11536 --- [achat-en-ligne-ms] [SpringApplicationShutdownHook] org.hibernate.SQL                        : 
+    drop table if exists achats cascade 
+2026-03-20T18:31:02.981Z DEBUG 11536 --- [achat-en-ligne-ms] [SpringApplicationShutdownHook] org.hibernate.SQL                        : 
+    drop table if exists produits cascade 
+2026-03-20T18:31:02.982Z DEBUG 11536 --- [achat-en-ligne-ms] [SpringApplicationShutdownHook] org.hibernate.SQL                        : 
+    drop table if exists user_accounts cascade 
+2026-03-20T18:31:02.985Z DEBUG 11536 --- [achat-en-ligne-ms] [SpringApplicationShutdownHook] org.hibernate.SQL                        : 
+    drop table if exists ventes cascade 
+2026-03-20T18:31:03.106Z  INFO 11536 --- [achat-en-ligne-ms] [SpringApplicationShutdownHook] org.ehcache.core.EhcacheManager          : Cache 'produits' removed from EhcacheManager.
+2026-03-20T18:31:03.108Z  INFO 11536 --- [achat-en-ligne-ms] [SpringApplicationShutdownHook] org.ehcache.core.EhcacheManager          : Cache 'achats' removed from EhcacheManager.
+2026-03-20T18:31:03.111Z  INFO 11536 --- [achat-en-ligne-ms] [SpringApplicationShutdownHook] org.ehcache.core.EhcacheManager          : Cache 'userAccounts' removed from EhcacheManager.
+2026-03-20T18:31:03.111Z  INFO 11536 --- [achat-en-ligne-ms] [SpringApplicationShutdownHook] org.ehcache.core.EhcacheManager          : Cache 'ventes' removed from EhcacheManager.
+2026-03-20T18:31:03.215Z  INFO 11536 --- [achat-en-ligne-ms] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-03-20T18:31:03.237Z  INFO 11536 --- [achat-en-ligne-ms] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
